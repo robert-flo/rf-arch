@@ -1,0 +1,4 @@
+pkgname: rf
+fuente: robert-flo/rf
+canal: stable
+template_ref: "1d00f7a74a19e7740c43d89d434fa108736ac035"
